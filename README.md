@@ -86,3 +86,5 @@ pytest
 ```
 
 Because the NRCS endpoints are public Internet services, tests mock HTTP requests and run offline by default. Configure proxies or inject a custom `requests.Session` instance if your environment needs it.
+
+[List of Available Web Services](https://sdmdataaccess.nrcs.usda.gov/WebServiceHelp.aspx)
